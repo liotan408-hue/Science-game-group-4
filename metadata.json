@@ -1,0 +1,8 @@
+{
+  "name": "Science Ahead: 3D Mixture Lab",
+  "description": "Interactive 3D chemistry lab game exploring mixtures, solutions, separation techniques, and chemical reactions from Science Ahead Book 8.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
